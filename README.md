@@ -1,5 +1,11 @@
 # 📱 Hutch Mobile App – Home Screen Redesign
 
+<div align="center">
+
+<img src="preview/hutch-banner.png" width="100%" alt="Hutch Mobile App Redesign Banner">
+
+</div>
+
 A modern UI/UX redesign concept of the Hutch mobile application home screen, created using **Figma**.
 
 This project explores a cleaner, more modern, and user-friendly interface with improved visual hierarchy, intuitive navigation, and an enhanced mobile experience.
@@ -75,9 +81,12 @@ Through this project, I explored and practiced:
 - Explore interactive prototypes in Figma.
 - Conduct usability testing and improve the design based on feedback.
 
-## 🔗 Figma Design
+## 🔗 Figma Design & Prototype
 
-[View the Design on Figma](ADD_YOUR_FIGMA_LINK_HERE)
+Explore the complete design and interactive prototype created in Figma.
+
+- 🎨 **UI Design:** [View Figma Design](https://www.figma.com/design/V3qH2U1fhd2CjwmyFGsWyS/HUTCH-mobile-app-home-redesign?node-id=0-1&t=x72SivxGATG9cya6-1)
+- 🚀 **Interactive Prototype:** [View Figma Prototype](https://www.figma.com/proto/V3qH2U1fhd2CjwmyFGsWyS/HUTCH-mobile-app-home-redesign?node-id=2-43&viewport=4206%2C-6396%2C0.18&t=R3MeBDwXbNaTWDCn-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2%3A43&page-id=0%3A1)
 
 ## 👨‍💻 Designer
 
@@ -85,8 +94,7 @@ Through this project, I explored and practiced:
 
 UI/UX Design Enthusiast | BICT Undergraduate
 
-- GitHub: [Sarangahewage123](https://github.com/Sarangahewage123)
-- LinkedIn: [Your LinkedIn Profile](ADD_YOUR_LINKEDIN_LINK_HERE)
+- LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/saranga-hewage-305631330)
 
 ## ⚠️ Disclaimer
 
