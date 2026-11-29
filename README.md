@@ -27,7 +27,7 @@ The redesign focuses on improving the presentation of important features, organi
 
 ### Original Home Screen
 
-![Original Hutch Home Screen](design/original-home-screen.png)
+![Original Hutch Home Screen](design/original-home-screen.jpg)
 
 ### Redesigned Home Screen
 
