@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="preview/hutch-banner.png" width="100%" alt="Hutch Mobile App Redesign Banner">
+<img src="design/hutch-banner.png" width="100%" alt="Hutch Mobile App Redesign Banner">
 
 </div>
 
